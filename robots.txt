@@ -1,0 +1,30 @@
+# Shokem Marine Ventures - https://shokem.ng
+# Everything on the site is public and meant to be found by search engines and AI search tools.
+
+User-agent: *
+Allow: /
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI search / assistant crawlers (listed explicitly so the intent is unambiguous)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+Sitemap: https://shokem.ng/sitemap.xml
